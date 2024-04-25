@@ -1,4 +1,4 @@
-<h2>Blue Appearance</h2>
+<h2>Blue</h2>
 <table>
 <tr>
 <td><img src="Content/Screenshots/./CartScreen1.Blue_light_screenshot_framed.png" alt="CartScreen1.Blue_light_screenshot_framed.png"></td>
@@ -153,7 +153,7 @@
 <td><img src="Content/Screenshots/./SignUpScreen4.Blue_dark_screenshot_framed.png" alt="SignUpScreen4.Blue_dark_screenshot_framed.png"></td>
 </tr>
 </table>
-<h2>DSKit Appearance</h2>
+<h2>DSKit</h2>
 <table>
 <tr>
 <td><img src="Content/Screenshots/./CartScreen1.DSKit_light_screenshot_framed.png" alt="CartScreen1.DSKit_light_screenshot_framed.png"></td>
@@ -308,7 +308,7 @@
 <td><img src="Content/Screenshots/./SignUpScreen4.DSKit_dark_screenshot_framed.png" alt="SignUpScreen4.DSKit_dark_screenshot_framed.png"></td>
 </tr>
 </table>
-<h2>Dark Appearance</h2>
+<h2>Dark</h2>
 <table>
 <tr>
 <td><img src="Content/Screenshots/./CartScreen1.Dark_light_screenshot_framed.png" alt="CartScreen1.Dark_light_screenshot_framed.png"></td>
@@ -463,7 +463,7 @@
 <td><img src="Content/Screenshots/./SignUpScreen4.Dark_dark_screenshot_framed.png" alt="SignUpScreen4.Dark_dark_screenshot_framed.png"></td>
 </tr>
 </table>
-<h2>Peach Appearance</h2>
+<h2>Peach</h2>
 <table>
 <tr>
 <td><img src="Content/Screenshots/./CartScreen1.Peach_light_screenshot_framed.png" alt="CartScreen1.Peach_light_screenshot_framed.png"></td>
@@ -618,7 +618,7 @@
 <td><img src="Content/Screenshots/./SignUpScreen4.Peach_dark_screenshot_framed.png" alt="SignUpScreen4.Peach_dark_screenshot_framed.png"></td>
 </tr>
 </table>
-<h2>Retro Appearance</h2>
+<h2>Retro</h2>
 <table>
 <tr>
 <td><img src="Content/Screenshots/./CartScreen1.Retro_light_screenshot_framed.png" alt="CartScreen1.Retro_light_screenshot_framed.png"></td>

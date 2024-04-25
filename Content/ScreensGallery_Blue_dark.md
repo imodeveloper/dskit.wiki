@@ -5,7 +5,7 @@
 <p align='center'><b>Note:</b> Click on screens image to open the source code.</p>
 <table>
 <tr>
-<td><a href="../DSKitExplorer/Screens/./CartScreen1.swift"><img src="Screenshots/./CartScreen1.Blue_dark_screenshot_framed.png" alt="CartScreen1.Blue_dark_screenshot_framed.png"></a></td>
+<td><a href="../DSKitExplorer/Screens/./CartScreen1.swift"><img src="Content/Screenshots/./CartScreen1.Blue_dark_screenshot_framed.png" alt="CartScreen1.Blue_dark_screenshot_framed.png"></a></td>
 <td><a href="../DSKitExplorer/Screens/./CartScreen2.swift"><img src="Screenshots/./CartScreen2.Blue_dark_screenshot_framed.png" alt="CartScreen2.Blue_dark_screenshot_framed.png"></a></td>
 <td><a href="../DSKitExplorer/Screens/./CartScreen3.swift"><img src="Screenshots/./CartScreen3.Blue_dark_screenshot_framed.png" alt="CartScreen3.Blue_dark_screenshot_framed.png"></a></td>
 </tr>

@@ -76,7 +76,6 @@
 <td><img src="Content/Screenshots/./SignUpScreen4.Blue_light_screenshot_framed.png" alt="SignUpScreen4.Blue_light_screenshot_framed.png"></td>
 </tr>
 </table>
-<h3>Dark</h3>
 <table>
 <tr>
 <td><img src="Content/Screenshots/./CartScreen1.Blue_dark_screenshot_framed.png" alt="CartScreen1.Blue_dark_screenshot_framed.png"></td>
@@ -232,7 +231,6 @@
 <td><img src="Content/Screenshots/./SignUpScreen4.DSKit_light_screenshot_framed.png" alt="SignUpScreen4.DSKit_light_screenshot_framed.png"></td>
 </tr>
 </table>
-<h3>Dark</h3>
 <table>
 <tr>
 <td><img src="Content/Screenshots/./CartScreen1.DSKit_dark_screenshot_framed.png" alt="CartScreen1.DSKit_dark_screenshot_framed.png"></td>
@@ -388,7 +386,6 @@
 <td><img src="Content/Screenshots/./SignUpScreen4.Dark_light_screenshot_framed.png" alt="SignUpScreen4.Dark_light_screenshot_framed.png"></td>
 </tr>
 </table>
-<h3>Dark</h3>
 <table>
 <tr>
 <td><img src="Content/Screenshots/./CartScreen1.Dark_dark_screenshot_framed.png" alt="CartScreen1.Dark_dark_screenshot_framed.png"></td>
@@ -544,7 +541,6 @@
 <td><img src="Content/Screenshots/./SignUpScreen4.Peach_light_screenshot_framed.png" alt="SignUpScreen4.Peach_light_screenshot_framed.png"></td>
 </tr>
 </table>
-<h3>Dark</h3>
 <table>
 <tr>
 <td><img src="Content/Screenshots/./CartScreen1.Peach_dark_screenshot_framed.png" alt="CartScreen1.Peach_dark_screenshot_framed.png"></td>
@@ -700,7 +696,6 @@
 <td><img src="Content/Screenshots/./SignUpScreen4.Retro_light_screenshot_framed.png" alt="SignUpScreen4.Retro_light_screenshot_framed.png"></td>
 </tr>
 </table>
-<h3>Dark</h3>
 <table>
 <tr>
 <td><img src="Content/Screenshots/./CartScreen1.Retro_dark_screenshot_framed.png" alt="CartScreen1.Retro_dark_screenshot_framed.png"></td>

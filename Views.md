@@ -40,6 +40,7 @@ Code example result:
 
 <p width="100%">
 <img align="left" src="DSKitTests/__Snapshots__/DSKitTests/DSVStack.1.png" width="35%"/>
+</br>
 </p>
 
 ---

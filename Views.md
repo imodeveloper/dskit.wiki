@@ -2,7 +2,7 @@
 
 `DSVStack` is a SwiftUI component within the DSKit framework designed to layout child views vertically with customizable spacing and alignment. It enhances the standard `VStack` by integrating design system themes and spacing guidelines.
 
-**Initialization:**
+##### Initialization:
 Initializes a `DSVStack` with alignment, spacing, and dynamic content.
 - Parameters:
 - `alignment`: The horizontal alignment of content within the stack. Defaults to `.leading`.
@@ -38,14 +38,7 @@ struct Testable_DSVStack: View {
 ```
 Code example result:
 
-<table>
-    <tr>
-        <td>
-        <img align="left" src="DSKitTests/__Snapshots__/DSKitTests/DSVStack.1.png" width="35%"/>
-        </td>
-    </tr>
-<table/>
-</p>
+<table><tr><td><img align="left" src="DSKitTests/__Snapshots__/DSKitTests/DSVStack.1.png" width="35%"/></td></tr><table/>
 
 ## DSHStack
 

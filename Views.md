@@ -39,7 +39,8 @@ struct Testable_DSVStack: View {
 Code example result:
 
 <img align="left" src="DSKitTests/__Snapshots__/DSKitTests/DSVStack.1.png" width="35%"/>
-\n
+
+---
 
 ## DSHStack
 

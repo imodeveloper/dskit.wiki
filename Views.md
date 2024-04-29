@@ -11,7 +11,7 @@ Initializes a `DSVStack` with alignment, spacing, and dynamic content.
 
 **Usage:**
 `DSVStack` is particularly useful for creating layouts where vertical arrangement of components is required, maintaining consistency with the design system’s spacing and alignment guidelines.
-#### Code example:
+**Code example:**
 Here is how you might set up it within your views:
 ```swift
 struct Testable_DSVStack: View {
@@ -39,9 +39,6 @@ struct Testable_DSVStack: View {
 Code example result:
 
 <img align="left" src="DSKitTests/__Snapshots__/DSKitTests/DSVStack.1.png" width="35%"/>
-
-
-
 
 ## DSHStack
 

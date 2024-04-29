@@ -2,14 +2,14 @@
 
 `DSVStack` is a SwiftUI component within the DSKit framework designed to layout child views vertically with customizable spacing and alignment. It enhances the standard `VStack` by integrating design system themes and spacing guidelines.
 
-#### Initialization:
+**Initialization:**
 Initializes a `DSVStack` with alignment, spacing, and dynamic content.
 - Parameters:
 - `alignment`: The horizontal alignment of content within the stack. Defaults to `.leading`.
 - `spacing`: Specifies the space between each item within the stack. Defaults to `.regular`.
 - `content`: A `@ViewBuilder` closure that generates the content of the stack.
 
-#### Usage:
+**Usage:**
 `DSVStack` is particularly useful for creating layouts where vertical arrangement of components is required, maintaining consistency with the design system’s spacing and alignment guidelines.
 #### Code example:
 Here is how you might set up it within your views:
@@ -54,7 +54,7 @@ Initializes a `DSHStack` with alignment, spacing, and dynamic content.
 - `spacing`: Specifies the space between each item within the stack. Defaults to `.regular`.
 - `content`: A `@ViewBuilder` closure that generates the content of the stack.
 
-#### Usage:
+**Usage:**
 `DSHStack` is particularly useful for creating layouts where horizontal arrangement of components is required, maintaining consistency with the design system’s spacing and alignment guidelines.
 #### Code example:
 Here is how you might set up it within your views:
@@ -92,7 +92,7 @@ Code example result:
 
 `DSGrid` is a flexible and customizable grid component within the DSKit framework, designed to display collections of data in a grid layout. It is adaptable to various content types and layouts, making it an essential tool for creating responsive and aesthetically pleasing UIs.
 
-#### Initialization:
+**Initialization:**
 Initializes `DSGrid` with customizable settings for layout and data handling.
 - Parameters:
 - `viewHeight`: Optional height for each item, allowing for uniform or dynamic row heights.
@@ -102,7 +102,7 @@ Initializes `DSGrid` with customizable settings for layout and data handling.
 - `id`: KeyPath to the unique identifier for each data item.
 - `content`: Closure that returns a `Content` view for each data item.
 
-#### Usage:
+**Usage:**
 `DSGrid` can be used in various applications, from displaying photos in a gallery to creating a product list in an e-commerce app.
 #### Code example:
 Here is how you might set up it within your views:
@@ -133,7 +133,7 @@ Code example result:
 
 `DSButton` is a highly customizable button component in the DSKit framework, designed to accommodate various styles and use cases within the application. It supports several predefined styles as well as custom configurations, making it versatile for different interface needs.
 
-#### Styles:
+**Styles:**
 `DSButton` offers multiple styles to cater to different UI requirements:
 - `default`: Standard button style.
 - `light`: A lighter version of the button, typically for less emphasis.
@@ -141,7 +141,7 @@ Code example result:
 - `custom(color: Color)`: Allows for a custom color to be specified.
 - `clear`: A button style without a background.
 
-#### Initializers:
+ **Initializers:**
 Multiple initializers allow for various configurations of the button, supporting images, custom spacing, and push-to-sides behavior:
 - Parameters:
 - `title`: The text to be displayed on the button.
@@ -153,12 +153,12 @@ Multiple initializers allow for various configurations of the button, supporting
 - `spacing`: The spacing to use within the button, particularly between the icon and text.
 - `action`: The closure executed when the button is tapped.
 
-#### Customization:
+**Customization:**
 Extensions on `DSButton` provide convenient static methods to create commonly used button configurations:
 - `callToActionLink`: Creates a button styled as a call-to-action link.
 - `sfSymbol`: Creates a button with an SF Symbol icon, ideal for toolbar or icon-only buttons.
  
-#### Usage:
+**Usage:**
 `DSButton` can be used in various parts of the application where user interaction is required. It is capable of handling both text and icons, and can be styled dynamically according to the design requirements.
 #### Code example:
 Here is how you might set up it within your views:
@@ -221,14 +221,14 @@ Code example result:
 ## DSText
 
 `DSText` is a SwiftUI component within the DSKit framework designed to display text with enhanced styling capabilities, allowing for customization according to the design system's guidelines. It integrates seamlessly with environmental settings for appearance and view style to ensure consistency across the application.
-
-#### Initialization:
+ 
+**Initialization:**
 Initializes a `DSText` with the text content and optional alignment.
 - Parameters:
 - `text`: The text to be displayed.
 - `multilineTextAlignment`: Alignment of the text within the view, defaulting to `.leading`.
 
-#### Usage:
+**Usage:**
 `DSText` is ideal for displaying any textual content where adherence to a design system is required. It supports multiple text styles and configurations, making it versatile for use in titles, body text, captions, and more.
 #### Code example:
 Here is how you might set up it within your views:
@@ -284,7 +284,7 @@ Code example result:
 
 `DSHScroll` is a SwiftUI component designed to display a horizontally scrollable view within the DSKit framework. It is ideal for presenting a collection of elements, such as images or cards, in a seamless, scrollable format that extends horizontally.
 
-#### Initialization:
+**Initialization:**
 Initializes a `DSHScroll` with parameters that control layout and behavior.
 - Parameters:
 - `spacing`: Specifies the space between each item within the scroll view.
@@ -292,7 +292,7 @@ Initializes a `DSHScroll` with parameters that control layout and behavior.
 - `id`: KeyPath to the unique identifier for each data item.
 - `content`: Closure returning a `Content` view for each item in the collection.
 
-#### Usage:
+**Usage:**
 `DSHScroll` is particularly useful in scenarios where users need to browse through a series of items without navigating away from the current view context, such as in a media gallery or a horizontal list of options.
 #### Code example:
 Here is how you might set up it within your views:
@@ -324,7 +324,7 @@ Code example result:
 
 `DSCoverFlow` is a SwiftUI component that creates a customizable, paginated scroll view. It is designed to display a sequence of views, such as images or cards, in a horizontal scrollable layout. This component is useful for creating cover flow or carousel-like interfaces.
 
-#### Initialization:
+**Initialization:**
 Initializes `DSCoverFlow` with specific layout and behavioral settings.
 - Parameters:
 - `height`: `DSDimension` specifying the height of the cover flow.
@@ -366,14 +366,14 @@ Code example result:
 
  `DSImageView` is a versatile SwiftUI component within the DSKit framework designed to display images in various formats including system symbols, local images, and remote images. It supports extensive customization options to fit the design system's requirements.
  
- #### Initialization:
+**Initialization:**
  The `DSImageView` can be initialized with various types of image sources:
  - System symbols with optional tinting.
  - Local UI images with optional display shapes and tinting.
  - Remote image URLs with automatic fetching and display.
  - Each initializer configures the view to handle specific image requirements such as scaling, aspect ratio, and shape.
 
- #### Usage:
+**Usage:**
  `DSImageView` is ideal for applications requiring diverse image representations, from icons in buttons to profile pictures, and gallery images. Its flexibility makes it suitable for almost any visual representation involving images in a SwiftUI application.
 #### Code example:
 Here is how you might set up it within your views:
@@ -462,12 +462,12 @@ Code example result:
 
 `DSTermsAndConditions` is a SwiftUI component within the DSKit framework designed to display terms and privacy policy information clearly and interactively. It typically includes a preamble message followed by links to the terms of service and privacy policy documents.
 
-#### Initialization:
+**Initialization:**
 Initializes a `DSTermsAndConditions` with a specific message.
 - Parameters:
 - `message`: The text that precedes the links to terms and privacy policy.
 
-#### Usage:
+**Usage:**
 `DSTermsAndConditions` is ideal for registration screens, checkout processes, or any application section where legal agreements or policy acknowledgments are necessary.
 #### Code example:
 Here is how you might set up it within your views:
@@ -489,14 +489,14 @@ Code example result:
 
 `DSPriceView` is a customizable view component designed to display price information effectively, accommodating various styles and states such as discounts. It adheres to the design system, responding dynamically to appearance and style settings.
 
-#### Initializer:
+**Initializer:**
 Initializes a `DSPriceView` with a given `DSPrice` model, text font key for style, and an optional color.
 - Parameters:
 - `price`: `DSPrice` struct containing amount, currency, and optional regular amount and discount badge.
 - `size`: `DSTextFontKey` indicating the text size and style.
 - `color`: Optional `Color` for the price text, defaults to nil.
  
-#### Usage:
+**Usage:**
 The `DSPriceView` can display a standard price, a regular (crossed-out) price when a discount is applicable, and an optional discount badge.
 #### Code example:
 Here is how you might set up it within your views:
@@ -532,14 +532,14 @@ Code example result:
 
 `DSGroupedList` is a SwiftUI component designed to display a collection of data in a grouped list format within the DSKit framework. It organizes elements in a vertical stack with dividers between items, suitable for settings where data needs to be sectioned clearly, such as in menus, forms, or any list-based interface.
 
-#### Initialization:
+**Initialization:**
 Initializes a `DSGroupedList` with essential parameters for handling data and custom content rendering.
 - Parameters:
 - `data`: The collection of data items.
 - `id`: KeyPath to the unique identifier for each data item.
 - `content`: Closure returning a `Content` view for each item in the data collection.
  
-#### Usage:
+**Usage:**
 `DSGroupedList` is particularly effective in environments where distinct visual separation of items is beneficial, enhancing both the organization and aesthetics of list presentations.
 #### Code example:
 Here is how you might set up it within your views:
@@ -570,13 +570,13 @@ Code example result:
 
 `DSSFSymbolButton` is a SwiftUI component within the DSKit framework designed to create a button with a system symbol icon. This view leverages SwiftUI's SF Symbols to provide a versatile and scalable button that can be used across various parts of an application, ensuring consistency with the design system.
 
-#### Initialization:
+**Initialization:**
 Initializes a `DSSFSymbolButton` with a symbol name and size.
 - Parameters:
 - `name`: The SF Symbol name to use for the button icon.
 - `size`: The size of the icon, affecting both the icon's scale and the overall button size.
 
-#### Usage:
+**Usage:**
 `DSSFSymbolButton` is suitable for a wide range of applications where icons are preferred over text for button labels, such as toolbars, navigation bars, or any user interface element requiring concise visual cues.
 #### Code example:
 Here is how you might set up it within your views:
@@ -598,13 +598,13 @@ Code example result:
 
 `DSRatingView` is a SwiftUI component within the DSKit framework designed to display a star rating system. It provides a visual representation of ratings through customizable star icons, suitable for review systems, product ratings, or any feature requiring a rating visualization.
 
-#### Initialization:
+**Initialization:**
 Initializes a `DSRatingView` with a specific rating and optional size for the star icons.
 - Parameters:
 - `rating`: The numeric rating to display.
 - `size`: The visual size of each star icon.
 
-#### Usage:
+**Usage:**
 `DSRatingView` is ideal for applications where users need to view or input ratings, such as in product reviews, service evaluations, or user feedback mechanisms.
 #### Code example:
 Here is how you might set up it within your views:
@@ -632,7 +632,7 @@ Code example result:
 
 `DSRadioPickerView` is a SwiftUI component designed to offer a customizable radio button selection interface within the DSKit framework. It allows users to select a single option from a list of available options, making it ideal for forms, surveys, and settings.
 
-#### Initialization:
+**Initialization:**
 Initializes a `DSRadioPickerView` with data and custom content rendering options.
 - Parameters:
 - `data`: The collection of data items.
@@ -640,10 +640,10 @@ Initializes a `DSRadioPickerView` with data and custom content rendering options
 - `selected`: A `Binding` to the currently selected data element.
 - `content`: Closure that generates a view for each item, provided with selection status.
 
-#### Interaction:
+**Interaction:**
 - Tapping an item updates the selection state, accompanied by haptic feedback to enhance user interaction.
 
-#### Usage:
+**Usage:**
 `DSRadioPickerView` is suitable for scenarios where users need to make a single selection from multiple options, such as choosing a color, selecting a configuration option, or setting preferences.
 #### Code example:
 Here is how you might set up it within your views:
@@ -669,16 +669,16 @@ Code example result:
 
 `DSQuantityPicker` is a SwiftUI component within the DSKit framework designed for interactive quantity selection in user interfaces, typically used in e-commerce applications or any setting where users need to specify a number of items.
 
-#### Initialization:
+**Initialization:**
 Initializes a `DSQuantityPicker` with an optional initial quantity.
 - Parameters:
 - `quantity`: The initial quantity, defaulting to 1 if not specified.
 
-#### Interaction:
+**Interaction:**
 - The decrement button is only active when the quantity is greater than 1, visually indicated by reduced saturation and opacity.
 - Both increment and decrement buttons utilize haptic feedback to enhance the tactile response of the interface.
 
-#### Usage:
+**Usage:**
 `DSQuantityPicker` can be easily integrated into shopping carts, booking forms, or any interface where item count adjustments are necessary.
 
 #### Code example:
@@ -701,12 +701,12 @@ Code example result:
 
 `DSPickerView` is a versatile SwiftUI component within the DSKit framework, designed to present selectable content in various styles such as a horizontal scroll or a grid. It offers a dynamic way to select items from a collection, adapting to different content layouts based on user preferences or UI requirements.
 
-#### Styles:
+**Styles:**
 The `Style` enum defines how the items are presented:
 - `horizontalScroll`: Items are displayed in a horizontally scrolling list.
 - `grid(columns: Int)`: Items are arranged in a grid with a specified number of columns.
 
-#### Initialization:
+**Initialization:**
 Initializes a `DSPickerView` with customization options for layout and interaction.
 - Parameters:
 - `style`: The visual layout style of the picker.
@@ -766,12 +766,12 @@ Code example result:
 
 `DSBottomContainer` is component designed to display content at the bottom of the screen, commonly used for adding buttons or contextual information to forms and dialogs. It enhances the display by adding a top shadow and managing spacing, ensuring that the content is both visually appealing and functionally positioned.
 
-#### Initializer:
+**Initializer:**
 Initializes a `DSBottomContainer` with a view builder closure that defines its content.
 - Parameters:
 - `content`: A closure returning the content of the container. This closure is marked with `@ViewBuilder` to allow for multiple views to be composed together.
 
-#### Usage:
+ **Usage:**
 `DSBottomContainer` is typically used to anchor controls or information at the bottom of the interface, adding visual structure and focus to bottom-placed elements.
 #### Code example:
 Here is how you might set up it within your views:
@@ -802,10 +802,10 @@ Code example result:
 
  `DSDivider` is a simple, design-aware component within the DSKit framework that renders a visual separation line between UI elements. It conforms to the design system's aesthetics, adapting its appearance based on environmental settings.
 
-#### Initialization:
+**Initialization:**
 The `DSDivider` is initialized without parameters, defaulting to predefined styling that respects the current theme and spacing conventions.
 
-#### Usage:
+**Usage:**
 `DSDivider` is used to visually separate content within a view, often between list items, sections in a form, or alongside layout changes.
 #### Code example:
 Here is how you might set up it within your views:
@@ -827,13 +827,13 @@ Code example result:
 
 `DSTextField` is a customizable SwiftUI component within the DSKit framework designed to handle user input, integrating essential functionalities such as security, validation, and appearance customization. It supports text input, secure entry for passwords, and validation based on various criteria.
 
-#### Initialization:
+**Initialization:**
 Initializes a `DSTextField` with various options for handling different types of input and validation.
 - Parameters:
 - `name`: The name of the SF Symbol to display within the text field.
 - `size`: The size of the symbol icon within the text field.
 
-#### Usage:
+**Usage:**
 `DSTextField` is suitable for forms, login screens, and any interface where user input is required. The secure entry option and input validation make it particularly useful for handling sensitive information.
 #### Code example:
 Here is how you might set up it within your views:
@@ -884,11 +884,11 @@ Code example result:
 
 `DSChevronView` is a simple, reusable view component within the DSKit framework designed to display a chevron icon. This component is typically used to indicate navigation or the ability to disclose more information, commonly found in list items or collapsible sections.
 
-#### Initialization:
+**Initialization:**
 The `DSChevronView` is initialized without any parameters, defaulting to a predefined configuration:
 - Initializes with a default system image named "chevron.right".
 
-#### Usage:
+ **Usage:**
 `DSChevronView` is straightforward to use in various UI components where a visual indication for navigation or expansion is required.
 #### Code example:
 Here is how you might set up it within your views:
@@ -910,12 +910,12 @@ Code example result:
 
 `DSToolbarSFSymbolButton` is a SwiftUI component within the DSKit framework designed specifically for toolbars. It utilizes SF Symbols to provide a standard and visually consistent icon-based button, suitable for use in navigation bars, toolbars, or any interface requiring icon buttons.
 
-#### Initialization:
+**Initialization:**
 Initializes a `DSToolbarSFSymbolButton` with the SF Symbol name.
 - Parameters:
 - `name`: The SF Symbol name to use for the button icon, reflecting the button's function or action.
 
-#### Usage:
+**Usage:**
 `DSToolbarSFSymbolButton` is ideal for applications requiring accessible, touch-friendly icon buttons in a toolbar. This component is particularly effective in contexts where space is limited, and icons convey actions more efficiently than text.
 #### Code example:
 Here is how you might set up it within your views:
@@ -937,14 +937,14 @@ Code example result:
 
 `DSSectionHeaderView` is a SwiftUI component within the DSKit framework designed to provide a standard header for sections in interfaces. It typically includes a title and an actionable button, often used in list views, dashboards, or as part of more complex layouts where sections need clear labels and optional actions.
 
-#### Initialization:
+**Initialization:**
 Initializes a `DSSectionHeaderView` with a title, action title, and a closure for handling button taps.
 - Parameters:
 - `title`: The text to display as the section header.
 - `actionTitle`: The text for the action button.
 - `action`: The closure to execute when the action button is tapped.
 
-#### Usage:
+**Usage:**
 `DSSectionHeaderView` is ideally used at the top of sections where a clear distinction and optional user interaction are needed, such as in settings menus, content lists, or information panels.
 #### Code example:
 Here is how you might set up it within your views:
